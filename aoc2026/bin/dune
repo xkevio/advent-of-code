@@ -1,0 +1,4 @@
+(executable
+ (public_name aoc2026)
+ (name day01)
+ (libraries aoc2026))
