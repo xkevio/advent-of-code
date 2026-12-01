@@ -7,7 +7,7 @@
 (source
  (github username/reponame))
 
-(authors "Author Name <author@example.com>")
+(authors "xkevio <xkeviota@gmail.com>")
 
 (maintainers "Maintainer Name <maintainer@example.com>")
 
@@ -17,8 +17,8 @@
 
 (package
  (name aoc2026)
- (synopsis "A short synopsis")
- (description "A longer description")
+ (synopsis "Advent of Code 2026")
+ (description "Advent of Code 2026")
  (depends ocaml)
  (tags
   ("add topics" "to describe" your project)))
